@@ -1,0 +1,11 @@
+# Unity 缓存/库/临时文件 全部忽略
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/[Ss]treamingAssets/Temp/
+*.log
+.DS_Store
+*.suo
+*.tmp
